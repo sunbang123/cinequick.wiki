@@ -1,6 +1,8 @@
 Welcome to the cinequick wiki!
 
 1. heroku 서버 호스팅
+- [step1](/sunbang123/cinequick/wiki/step1)
+
 
 <img width="634" alt="image" src="https://github.com/sunbang123/cinequick/assets/93497158/fbfba256-b1b0-4802-881d-f4a206de65d8">
 
