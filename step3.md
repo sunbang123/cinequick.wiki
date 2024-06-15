@@ -7,6 +7,9 @@ vercel.json을 추가하고, vercel 개발 환경 설정에서 영화진흥위�
 
 * * *
 
-결과 = movies 엔드포인트로 접근시 주소 생성.
+결과 = movies 엔드포인트로 접근시 해당 일의 일별박스오피스 데이터에 접근할 수 있다.
 
 <img width="815" alt="image" src="https://github.com/sunbang123/cinequick/assets/93497158/d3777f94-801c-4dc2-8fcc-561b25aff42b">
+
+
+<img width="277" alt="image" src="https://github.com/sunbang123/cinequick/assets/93497158/d5bd1052-456e-4559-a63d-a2801529fa73">
