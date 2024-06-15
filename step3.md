@@ -1,1 +1,5 @@
+vercel.json을 추가하고, 영화진흥위원회 kobis에서 가져온 환경변수 설정함.
+
+<img width="959" alt="image" src="https://github.com/sunbang123/cinequick/assets/93497158/c0e30343-e193-47de-8e0a-de16b63ad36b">
+
 <img width="815" alt="image" src="https://github.com/sunbang123/cinequick/assets/93497158/d3777f94-801c-4dc2-8fcc-561b25aff42b">
