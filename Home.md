@@ -11,6 +11,7 @@ Welcome to the cinequick wiki!
 같은상태임.
 netlify
 heroku
+vercel
 
 웹페이지 제작 계획
 1. 로그인 페이지
